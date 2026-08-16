@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0B0C0F" />
+    <title>Sudhanshu Sinha | Python Developer &amp; Full-Stack Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sudhanshu Sinha, a B.Tech CSE graduate and Python developer building practical AI-powered applications, backend systems, and modern web interfaces."
+    />
+    <meta name="author" content="Sudhanshu Sinha" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="Sudhanshu Sinha | Python Developer &amp; Full-Stack Portfolio" />
+    <meta
+      property="og:description"
+      content="B.Tech CSE graduate and developer focused on Python, SQL, and practical AI-powered web applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Sudhanshu Sinha | Python Developer &amp; Full-Stack Portfolio" />
+    <meta
+      name="twitter:description"
+      content="B.Tech CSE graduate and developer focused on Python, SQL, and practical AI-powered web applications."
+    />
+    <!-- Canonical URL: add the live site address after deployment. -->
+    <!-- <link rel="canonical" href="https://your-domain.example/" /> -->
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"
+        />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.17-3.37-1.17-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.04 1.53 1.04.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.84a9.5 9.5 0 0 1 2.5.34c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2Z"
+        />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.25 2.36 4.25 5.43v6.31ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22 0H2C.9 0 0 .9 0 2v20c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V2c0-1.1-.9-2-2-2Z"
+        />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home">
+          <img src="assets/favicon.svg" alt="" width="32" height="32" />
+          <span class="logo-text">Sudhanshu Sinha</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <p class="eyebrow">Developer portfolio</p>
+          <h1 id="hero-title">Sudhanshu Sinha</h1>
+          <p class="hero-role">Python Developer | Full-Stack Developer | AI/ML Enthusiast</p>
+          <p class="hero-focus">
+            Building practical AI-powered applications with Python, SQL, and modern web
+            technologies.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects</a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <ul class="social-links" aria-label="Contact links">
+            <li>
+              <a
+                class="social-link"
+                href="mailto:sudhanshutheking183@gmail.com"
+                aria-label="Email Sudhanshu Sinha"
+              >
+                <svg width="20" height="20" focusable="false" aria-hidden="true">
+                  <use href="#icon-mail"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="social-link"
+                href="https://github.com/sriiverse"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="GitHub profile (opens in a new tab)"
+              >
+                <svg width="20" height="20" focusable="false" aria-hidden="true">
+                  <use href="#icon-github"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                class="social-link"
+                href="https://www.linkedin.com/in/sudhanshu-sinha-4619a429a/"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="LinkedIn profile (opens in a new tab)"
+              >
+                <svg width="20" height="20" focusable="false" aria-hidden="true">
+                  <use href="#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="about" class="about section" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="section-heading">
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">A developer focused on useful systems</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I am a B.Tech Computer Science graduate building software at the intersection of
+              Python, data, and the web. I care about systems that are readable, reliable, and
+              useful—whether that is an API, a database workflow, or an interface people can
+              actually use.
+            </p>
+            <p>
+              My recent work focuses on practical AI-powered tools. QueryForge AI assists with
+              SQL query optimization and database work, PlacementPro+ supports career guidance
+              and placement preparation, and RepoRadar analyzes GitHub repositories.
+            </p>
+            <p>
+              I work with Python, SQL, Flask, FastAPI, PostgreSQL, MongoDB, and modern front-end
+              fundamentals, and I use Git, GitHub, and Docker as part of a straightforward
+              development workflow.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="focus-strip" aria-label="Areas of focus">
+        <div class="container">
+          <ul class="focus-list">
+            <li>
+              <span class="focus-index">01</span>
+              <span class="focus-label">AI Applications</span>
+            </li>
+            <li>
+              <span class="focus-index">02</span>
+              <span class="focus-label">Backend Systems</span>
+            </li>
+            <li>
+              <span class="focus-index">03</span>
+              <span class="focus-label">Data &amp; SQL</span>
+            </li>
+            <li>
+              <span class="focus-index">04</span>
+              <span class="focus-label">Full-Stack Web</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills" class="skills section" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Capabilities</p>
+            <h2 id="skills-title">Skills</h2>
+            <p class="section-intro">
+              A practical stack for backend services, data-backed applications, and clean web
+              interfaces.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>Languages</h3>
+              <ul>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>JavaScript</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Backend &amp; APIs</h3>
+              <ul>
+                <li>Flask</li>
+                <li>FastAPI</li>
+                <li>REST APIs</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Databases</h3>
+              <ul>
+                <li>PostgreSQL</li>
+                <li>MongoDB</li>
+                <li>SQL</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Tools</h3>
+              <ul>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Docker</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-title">Projects</h2>
+            <p class="section-intro">
+              AI-assisted products built around real workflows: databases, career preparation,
+              and repository analysis.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <p class="project-index">01</p>
+              <h3>QueryForge AI</h3>
+              <p>
+                AI-powered SQL query optimization and database assistant.
+              </p>
+              <p class="project-tags">SQL · Databases · AI</p>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://queryforge-sriiverse.netlify.app/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Live demo
+                  <span class="sr-only">for QueryForge AI (opens in a new tab)</span>
+                </a>
+                <a
+                  class="text-link"
+                  href="https://github.com/sriiverse/AI-SQL-Optimizer"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Source
+                  <span class="sr-only">for QueryForge AI on GitHub (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <p class="project-index">02</p>
+              <h3>PlacementPro+</h3>
+              <p>
+                AI-powered career guidance and placement preparation platform.
+              </p>
+              <p class="project-tags">Career · Full-stack · AI</p>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://placement-pro.netlify.app/login"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Live demo
+                  <span class="sr-only">for PlacementPro+ (opens in a new tab)</span>
+                </a>
+                <a
+                  class="text-link"
+                  href="https://github.com/sriiverse/Placement-Pro"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Source
+                  <span class="sr-only">for PlacementPro+ on GitHub (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <p class="project-index">03</p>
+              <h3>RepoRadar</h3>
+              <p>
+                AI-powered GitHub repository analysis platform.
+              </p>
+              <p class="project-tags">GitHub · Analysis · AI</p>
+              <div class="project-links">
+                <a
+                  class="text-link"
+                  href="https://repoai.sriiverseai.vercel.app/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Live demo
+                  <span class="sr-only">for RepoRadar (opens in a new tab)</span>
+                </a>
+                <a
+                  class="text-link"
+                  href="https://github.com/sriiverse/RepoRadar"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Source
+                  <span class="sr-only">for RepoRadar on GitHub (opens in a new tab)</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-intro">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let’s connect</h2>
+            <p>
+              This is a static portfolio, so the form is validated in the browser and does not
+              send a message to a server. To reach me, use email, GitHub, or LinkedIn.
+            </p>
+            <ul class="social-links" aria-label="Contact links">
+              <li>
+                <a
+                  class="social-link"
+                  href="mailto:sudhanshutheking183@gmail.com"
+                  aria-label="Email Sudhanshu Sinha"
+                >
+                  <svg width="20" height="20" focusable="false" aria-hidden="true">
+                    <use href="#icon-mail"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://github.com/sriiverse"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  aria-label="GitHub profile (opens in a new tab)"
+                >
+                  <svg width="20" height="20" focusable="false" aria-hidden="true">
+                    <use href="#icon-github"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="social-link"
+                  href="https://www.linkedin.com/in/sudhanshu-sinha-4619a429a/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  aria-label="LinkedIn profile (opens in a new tab)"
+                >
+                  <svg width="20" height="20" focusable="false" aria-hidden="true">
+                    <use href="#icon-linkedin"></use>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                maxlength="80"
+                aria-describedby="name-error"
+              />
+              <p class="field-error" id="name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                maxlength="120"
+                aria-describedby="email-error"
+              />
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input
+                id="subject"
+                name="subject"
+                type="text"
+                required
+                maxlength="120"
+                aria-describedby="subject-error"
+              />
+              <p class="field-error" id="subject-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                maxlength="2000"
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error" hidden></p>
+            </div>
+
+            <button class="button button-primary" type="submit">Submit</button>
+            <p class="form-note">
+              Submitting checks the fields locally. To continue the conversation, use email,
+              GitHub, or LinkedIn.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-name">Sudhanshu Sinha</p>
+          <p class="footer-tag">Python Developer · Full-Stack · AI/ML</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="footer-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <ul class="social-links" aria-label="Contact links">
+          <li>
+            <a
+              class="social-link"
+              href="mailto:sudhanshutheking183@gmail.com"
+              aria-label="Email Sudhanshu Sinha"
+            >
+              <svg width="20" height="20" focusable="false" aria-hidden="true">
+                <use href="#icon-mail"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="social-link"
+              href="https://github.com/sriiverse"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="GitHub profile (opens in a new tab)"
+            >
+              <svg width="20" height="20" focusable="false" aria-hidden="true">
+                <use href="#icon-github"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="social-link"
+              href="https://www.linkedin.com/in/sudhanshu-sinha-4619a429a/"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="LinkedIn profile (opens in a new tab)"
+            >
+              <svg width="20" height="20" focusable="false" aria-hidden="true">
+                <use href="#icon-linkedin"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <p class="footer-copy">© 2026 Sudhanshu Sinha. Built as a static front-end portfolio.</p>
+      </div>
+    </footer>
+
+    <a class="back-to-top" href="#home" aria-label="Back to top">
+      <span aria-hidden="true">↑</span>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
